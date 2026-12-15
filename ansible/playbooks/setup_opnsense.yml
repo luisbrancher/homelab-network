@@ -99,6 +99,7 @@
         # VM e LXCs do Proxmox. O MAC está fixo no Terraform (homelab-infra e dash-infra): os dois lados precisam bater
         - { name: 'k3s-node',       subnet: '10.10.10', ip: '10.10.10.11', mac: 'bc:24:11:5a:36:6a' }
         - { name: 'lxc-monitoring', subnet: '10.10.10', ip: '10.10.10.13', mac: 'bc:24:11:d1:3c:97' }
+        - { name: 'agents',         subnet: '10.10.10', ip: '10.10.10.25', mac: 'bc:24:11:69:87:9c' }
         - { name: 'forgejo',        subnet: '10.10.10', ip: '10.10.10.85', mac: 'bc:24:11:21:68:ac' }
         - { name: 'lfck',           subnet: '10.10.10', ip: '10.10.10.90', mac: 'bc:24:11:ae:8d:92' }
         - { name: 'cestou',         subnet: '10.10.10', ip: '10.10.10.91', mac: 'bc:24:11:9a:3a:e2' }
